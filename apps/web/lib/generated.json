@@ -1,0 +1,2898 @@
+{
+  "planned": [
+    {
+      "id": 1,
+      "en": "JSON Formatter",
+      "slug": "json-formatter",
+      "category": 1
+    },
+    {
+      "id": 2,
+      "en": "JSON Validator",
+      "slug": "json-validator",
+      "category": 1
+    },
+    {
+      "id": 3,
+      "en": "JSON Minifier",
+      "slug": "json-minifier",
+      "category": 1
+    },
+    {
+      "id": 4,
+      "en": "JSON Tree Viewer",
+      "slug": "json-tree-viewer",
+      "category": 1
+    },
+    {
+      "id": 5,
+      "en": "JSON Diff",
+      "slug": "json-diff",
+      "category": 1
+    },
+    {
+      "id": 6,
+      "en": "JSON to CSV",
+      "slug": "json-to-csv",
+      "category": 1
+    },
+    {
+      "id": 7,
+      "en": "JSON to Excel",
+      "slug": "json-to-excel",
+      "category": 1
+    },
+    {
+      "id": 8,
+      "en": "JSON to XML",
+      "slug": "json-to-xml",
+      "category": 1
+    },
+    {
+      "id": 9,
+      "en": "JSON to YAML",
+      "slug": "json-to-yaml",
+      "category": 1
+    },
+    {
+      "id": 10,
+      "en": "JSON to TypeScript Interface",
+      "slug": "json-to-typescript-interface",
+      "category": 1
+    },
+    {
+      "id": 11,
+      "en": "JSON to Java Class",
+      "slug": "json-to-java-class",
+      "category": 1
+    },
+    {
+      "id": 12,
+      "en": "JSON to C# Class",
+      "slug": "json-to-c-class",
+      "category": 1
+    },
+    {
+      "id": 13,
+      "en": "JSON Schema Generator",
+      "slug": "json-schema-generator",
+      "category": 1
+    },
+    {
+      "id": 14,
+      "en": "JSON Schema Validator",
+      "slug": "json-schema-validator",
+      "category": 1
+    },
+    {
+      "id": 15,
+      "en": "JSONPath Tester",
+      "slug": "jsonpath-tester",
+      "category": 1
+    },
+    {
+      "id": 16,
+      "en": "SQL Formatter",
+      "slug": "sql-formatter",
+      "category": 2
+    },
+    {
+      "id": 17,
+      "en": "SQL Minifier",
+      "slug": "sql-minifier",
+      "category": 2
+    },
+    {
+      "id": 18,
+      "en": "SQL Diff",
+      "slug": "sql-diff",
+      "category": 2
+    },
+    {
+      "id": 19,
+      "en": "Excel to SQL INSERT",
+      "slug": "excel-to-sql-insert",
+      "category": 2
+    },
+    {
+      "id": 20,
+      "en": "Excel to SQL UPDATE",
+      "slug": "excel-to-sql-update",
+      "category": 2
+    },
+    {
+      "id": 21,
+      "en": "Excel to SQL DELETE",
+      "slug": "excel-to-sql-delete",
+      "category": 2
+    },
+    {
+      "id": 22,
+      "en": "Excel to SQL MERGE",
+      "slug": "excel-to-sql-merge",
+      "category": 2
+    },
+    {
+      "id": 23,
+      "en": "CSV to SQL",
+      "slug": "csv-to-sql",
+      "category": 2
+    },
+    {
+      "id": 24,
+      "en": "JSON to SQL",
+      "slug": "json-to-sql",
+      "category": 2
+    },
+    {
+      "id": 25,
+      "en": "SQL IN Clause Generator",
+      "slug": "sql-in-clause-generator",
+      "category": 2
+    },
+    {
+      "id": 26,
+      "en": "CREATE TABLE Generator",
+      "slug": "create-table-generator",
+      "category": 2
+    },
+    {
+      "id": 27,
+      "en": "ALTER TABLE Generator",
+      "slug": "alter-table-generator",
+      "category": 2
+    },
+    {
+      "id": 28,
+      "en": "INSERT Statement Generator",
+      "slug": "insert-statement-generator",
+      "category": 2
+    },
+    {
+      "id": 29,
+      "en": "UPDATE Statement Generator",
+      "slug": "update-statement-generator",
+      "category": 2
+    },
+    {
+      "id": 30,
+      "en": "DELETE Statement Generator",
+      "slug": "delete-statement-generator",
+      "category": 2
+    },
+    {
+      "id": 31,
+      "en": "SQL Mock Data Generator",
+      "slug": "sql-mock-data-generator",
+      "category": 2
+    },
+    {
+      "id": 32,
+      "en": "Database Schema Comparison",
+      "slug": "database-schema-comparison",
+      "category": 2
+    },
+    {
+      "id": 33,
+      "en": "DDL to ER Diagram",
+      "slug": "ddl-to-er-diagram",
+      "category": 2
+    },
+    {
+      "id": 34,
+      "en": "DDL to Table Definition Excel",
+      "slug": "ddl-to-table-definition-excel",
+      "category": 2
+    },
+    {
+      "id": 35,
+      "en": "Table Definition Excel to DDL",
+      "slug": "table-definition-excel-to-ddl",
+      "category": 2
+    },
+    {
+      "id": 36,
+      "en": "Oracle Error Code Lookup",
+      "slug": "oracle-error-code-lookup",
+      "category": 2
+    },
+    {
+      "id": 37,
+      "en": "Oracle Date Format Generator",
+      "slug": "oracle-date-format-generator",
+      "category": 2
+    },
+    {
+      "id": 38,
+      "en": "Oracle Sequence Generator",
+      "slug": "oracle-sequence-generator",
+      "category": 2
+    },
+    {
+      "id": 39,
+      "en": "SQL Dialect Converter",
+      "slug": "sql-dialect-converter",
+      "category": 2
+    },
+    {
+      "id": 40,
+      "en": "SQL Syntax Checker",
+      "slug": "sql-syntax-checker",
+      "category": 2
+    },
+    {
+      "id": 41,
+      "en": "Excel to CSV",
+      "slug": "excel-to-csv",
+      "category": 3
+    },
+    {
+      "id": 42,
+      "en": "CSV to Excel",
+      "slug": "csv-to-excel",
+      "category": 3
+    },
+    {
+      "id": 43,
+      "en": "Excel to JSON",
+      "slug": "excel-to-json",
+      "category": 3
+    },
+    {
+      "id": 44,
+      "en": "Excel to HTML Table",
+      "slug": "excel-to-html-table",
+      "category": 3
+    },
+    {
+      "id": 45,
+      "en": "Excel Diff",
+      "slug": "excel-diff",
+      "category": 3
+    },
+    {
+      "id": 46,
+      "en": "CSV Diff",
+      "slug": "csv-diff",
+      "category": 3
+    },
+    {
+      "id": 47,
+      "en": "Excel Merge",
+      "slug": "excel-merge",
+      "category": 3
+    },
+    {
+      "id": 48,
+      "en": "Excel Split",
+      "slug": "excel-split",
+      "category": 3
+    },
+    {
+      "id": 49,
+      "en": "Remove Duplicate Rows",
+      "slug": "remove-duplicate-rows",
+      "category": 3
+    },
+    {
+      "id": 50,
+      "en": "CSV Viewer",
+      "slug": "csv-viewer",
+      "category": 3
+    },
+    {
+      "id": 51,
+      "en": "CSV Validator",
+      "slug": "csv-validator",
+      "category": 3
+    },
+    {
+      "id": 52,
+      "en": "CSV Column Extractor",
+      "slug": "csv-column-extractor",
+      "category": 3
+    },
+    {
+      "id": 53,
+      "en": "CSV Delimiter Converter",
+      "slug": "csv-delimiter-converter",
+      "category": 3
+    },
+    {
+      "id": 54,
+      "en": "Excel Data Masking",
+      "slug": "excel-data-masking",
+      "category": 3
+    },
+    {
+      "id": 55,
+      "en": "Excel Test Data Generator",
+      "slug": "excel-test-data-generator",
+      "category": 3
+    },
+    {
+      "id": 56,
+      "en": "Text Diff",
+      "slug": "text-diff",
+      "category": 4
+    },
+    {
+      "id": 57,
+      "en": "Word Counter",
+      "slug": "word-counter",
+      "category": 4
+    },
+    {
+      "id": 58,
+      "en": "Character Counter",
+      "slug": "character-counter",
+      "category": 4
+    },
+    {
+      "id": 59,
+      "en": "Byte Counter",
+      "slug": "byte-counter",
+      "category": 4
+    },
+    {
+      "id": 60,
+      "en": "Line Counter",
+      "slug": "line-counter",
+      "category": 4
+    },
+    {
+      "id": 61,
+      "en": "Remove Duplicate Lines",
+      "slug": "remove-duplicate-lines",
+      "category": 4
+    },
+    {
+      "id": 62,
+      "en": "Remove Empty Lines",
+      "slug": "remove-empty-lines",
+      "category": 4
+    },
+    {
+      "id": 63,
+      "en": "Remove Extra Spaces",
+      "slug": "remove-extra-spaces",
+      "category": 4
+    },
+    {
+      "id": 64,
+      "en": "Sort Lines",
+      "slug": "sort-lines",
+      "category": 4
+    },
+    {
+      "id": 65,
+      "en": "Reverse Lines",
+      "slug": "reverse-lines",
+      "category": 4
+    },
+    {
+      "id": 66,
+      "en": "Find and Replace",
+      "slug": "find-and-replace",
+      "category": 4
+    },
+    {
+      "id": 67,
+      "en": "Uppercase/Lowercase",
+      "slug": "uppercase-lowercase",
+      "category": 4
+    },
+    {
+      "id": 68,
+      "en": "camelCase",
+      "slug": "camelcase",
+      "category": 4
+    },
+    {
+      "id": 69,
+      "en": "snake_case",
+      "slug": "snake-case",
+      "category": 4
+    },
+    {
+      "id": 70,
+      "en": "PascalCase",
+      "slug": "pascalcase",
+      "category": 4
+    },
+    {
+      "id": 71,
+      "en": "kebab-case",
+      "slug": "kebab-case",
+      "category": 4
+    },
+    {
+      "id": 72,
+      "en": "Text Escape/Unescape",
+      "slug": "text-escape-unescape",
+      "category": 4
+    },
+    {
+      "id": 73,
+      "en": "Text to Array",
+      "slug": "text-to-array",
+      "category": 4
+    },
+    {
+      "id": 74,
+      "en": "Array to Text",
+      "slug": "array-to-text",
+      "category": 4
+    },
+    {
+      "id": 75,
+      "en": "CRLF/LF Converter",
+      "slug": "crlf-lf-converter",
+      "category": 4
+    },
+    {
+      "id": 76,
+      "en": "Base64 Encode",
+      "slug": "base64-encode",
+      "category": 5
+    },
+    {
+      "id": 77,
+      "en": "Base64 Decode",
+      "slug": "base64-decode",
+      "category": 5
+    },
+    {
+      "id": 78,
+      "en": "Base64 to Image",
+      "slug": "base64-to-image",
+      "category": 5
+    },
+    {
+      "id": 79,
+      "en": "Image to Base64",
+      "slug": "image-to-base64",
+      "category": 5
+    },
+    {
+      "id": 80,
+      "en": "URL Encode/Decode",
+      "slug": "url-encode-decode",
+      "category": 5
+    },
+    {
+      "id": 81,
+      "en": "HTML Encode/Decode",
+      "slug": "html-encode-decode",
+      "category": 5
+    },
+    {
+      "id": 82,
+      "en": "Unicode Encode/Decode",
+      "slug": "unicode-encode-decode",
+      "category": 5
+    },
+    {
+      "id": 83,
+      "en": "JWT Decoder",
+      "slug": "jwt-decoder",
+      "category": 5
+    },
+    {
+      "id": 84,
+      "en": "JWT Signature Verifier",
+      "slug": "jwt-signature-verifier",
+      "category": 5
+    },
+    {
+      "id": 85,
+      "en": "Hex Encode/Decode",
+      "slug": "hex-encode-decode",
+      "category": 5
+    },
+    {
+      "id": 86,
+      "en": "Binary Converter",
+      "slug": "binary-converter",
+      "category": 5
+    },
+    {
+      "id": 87,
+      "en": "ASCII Converter",
+      "slug": "ascii-converter",
+      "category": 5
+    },
+    {
+      "id": 88,
+      "en": "UTF-8 Converter",
+      "slug": "utf-8-converter",
+      "category": 5
+    },
+    {
+      "id": 89,
+      "en": "Shift-JIS Converter",
+      "slug": "shift-jis-converter",
+      "category": 5
+    },
+    {
+      "id": 90,
+      "en": "File Encoding Detector",
+      "slug": "file-encoding-detector",
+      "category": 5
+    },
+    {
+      "id": 91,
+      "en": "UUID Generator",
+      "slug": "uuid-generator",
+      "category": 6
+    },
+    {
+      "id": 92,
+      "en": "ULID Generator",
+      "slug": "ulid-generator",
+      "category": 6
+    },
+    {
+      "id": 93,
+      "en": "Password Generator",
+      "slug": "password-generator",
+      "category": 6
+    },
+    {
+      "id": 94,
+      "en": "Random String Generator",
+      "slug": "random-string-generator",
+      "category": 6
+    },
+    {
+      "id": 95,
+      "en": "Random Number Generator",
+      "slug": "random-number-generator",
+      "category": 6
+    },
+    {
+      "id": 96,
+      "en": "QR Code Generator",
+      "slug": "qr-code-generator",
+      "category": 6
+    },
+    {
+      "id": 97,
+      "en": "Barcode Generator",
+      "slug": "barcode-generator",
+      "category": 6
+    },
+    {
+      "id": 98,
+      "en": "Lorem Ipsum Generator",
+      "slug": "lorem-ipsum-generator",
+      "category": 6
+    },
+    {
+      "id": 99,
+      "en": "Mock User Generator",
+      "slug": "mock-user-generator",
+      "category": 6
+    },
+    {
+      "id": 100,
+      "en": "Mock Address Generator",
+      "slug": "mock-address-generator",
+      "category": 6
+    },
+    {
+      "id": 101,
+      "en": "Mock Email Generator",
+      "slug": "mock-email-generator",
+      "category": 6
+    },
+    {
+      "id": 102,
+      "en": "Mock Phone Number Generator",
+      "slug": "mock-phone-number-generator",
+      "category": 6
+    },
+    {
+      "id": 103,
+      "en": "Mock JSON Generator",
+      "slug": "mock-json-generator",
+      "category": 6
+    },
+    {
+      "id": 104,
+      "en": "Hash Generator",
+      "slug": "hash-generator",
+      "category": 6
+    },
+    {
+      "id": 105,
+      "en": "HMAC Generator",
+      "slug": "hmac-generator",
+      "category": 6
+    },
+    {
+      "id": 106,
+      "en": "Unix Timestamp Converter",
+      "slug": "unix-timestamp-converter",
+      "category": 7
+    },
+    {
+      "id": 107,
+      "en": "Date Format Converter",
+      "slug": "date-format-converter",
+      "category": 7
+    },
+    {
+      "id": 108,
+      "en": "Date Difference Calculator",
+      "slug": "date-difference-calculator",
+      "category": 7
+    },
+    {
+      "id": 109,
+      "en": "Time Difference Calculator",
+      "slug": "time-difference-calculator",
+      "category": 7
+    },
+    {
+      "id": 110,
+      "en": "Timezone Converter",
+      "slug": "timezone-converter",
+      "category": 7
+    },
+    {
+      "id": 111,
+      "en": "Cron Expression Generator",
+      "slug": "cron-expression-generator",
+      "category": 7
+    },
+    {
+      "id": 112,
+      "en": "Cron Expression Parser",
+      "slug": "cron-expression-parser",
+      "category": 7
+    },
+    {
+      "id": 113,
+      "en": "Work Time Calculator",
+      "slug": "work-time-calculator",
+      "category": 7
+    },
+    {
+      "id": 114,
+      "en": "Overtime Calculator",
+      "slug": "overtime-calculator",
+      "category": 7
+    },
+    {
+      "id": 115,
+      "en": "Business Days Calculator",
+      "slug": "business-days-calculator",
+      "category": 7
+    },
+    {
+      "id": 116,
+      "en": "Countdown Timer",
+      "slug": "countdown-timer",
+      "category": 7
+    },
+    {
+      "id": 117,
+      "en": "ISO 8601 Converter",
+      "slug": "iso-8601-converter",
+      "category": 7
+    },
+    {
+      "id": 118,
+      "en": "Full-width to Half-width",
+      "slug": "full-width-to-half-width",
+      "category": 8
+    },
+    {
+      "id": 119,
+      "en": "Half-width to Full-width",
+      "slug": "half-width-to-full-width",
+      "category": 8
+    },
+    {
+      "id": 120,
+      "en": "Hiragana to Katakana",
+      "slug": "hiragana-to-katakana",
+      "category": 8
+    },
+    {
+      "id": 121,
+      "en": "Katakana to Hiragana",
+      "slug": "katakana-to-hiragana",
+      "category": 8
+    },
+    {
+      "id": 122,
+      "en": "Kana to Romaji",
+      "slug": "kana-to-romaji",
+      "category": 8
+    },
+    {
+      "id": 123,
+      "en": "Romaji to Kana",
+      "slug": "romaji-to-kana",
+      "category": 8
+    },
+    {
+      "id": 124,
+      "en": "Japanese Character Counter",
+      "slug": "japanese-character-counter",
+      "category": 8
+    },
+    {
+      "id": 125,
+      "en": "Japanese Byte Counter",
+      "slug": "japanese-byte-counter",
+      "category": 8
+    },
+    {
+      "id": 126,
+      "en": "Shift-JIS to UTF-8",
+      "slug": "shift-jis-to-utf-8",
+      "category": 8
+    },
+    {
+      "id": 127,
+      "en": "UTF-8 to Shift-JIS",
+      "slug": "utf-8-to-shift-jis",
+      "category": 8
+    },
+    {
+      "id": 128,
+      "en": "Japanese Name Test Data Generator",
+      "slug": "japanese-name-test-data-generator",
+      "category": 8
+    },
+    {
+      "id": 129,
+      "en": "Japanese Address Test Data Generator",
+      "slug": "japanese-address-test-data-generator",
+      "category": 8
+    },
+    {
+      "id": 130,
+      "en": "Japanese Postal Code Validator",
+      "slug": "japanese-postal-code-validator",
+      "category": 8
+    },
+    {
+      "id": 131,
+      "en": "Japanese Phone Number Validator",
+      "slug": "japanese-phone-number-validator",
+      "category": 8
+    },
+    {
+      "id": 132,
+      "en": "Japanese Era Date Converter",
+      "slug": "japanese-era-date-converter",
+      "category": 8
+    },
+    {
+      "id": 133,
+      "en": "Japanese IT Glossary",
+      "slug": "japanese-it-glossary",
+      "category": 8
+    },
+    {
+      "id": 134,
+      "en": "Japanese Specification Template",
+      "slug": "japanese-specification-template",
+      "category": 8
+    },
+    {
+      "id": 135,
+      "en": "Japanese Test Case Template",
+      "slug": "japanese-test-case-template",
+      "category": 8
+    },
+    {
+      "id": 136,
+      "en": "Japanese Bug Report Generator",
+      "slug": "japanese-bug-report-generator",
+      "category": 8
+    },
+    {
+      "id": 137,
+      "en": "Japanese Business Email Template",
+      "slug": "japanese-business-email-template",
+      "category": 8
+    },
+    {
+      "id": 138,
+      "en": "Japanese Variable Name Dictionary",
+      "slug": "japanese-variable-name-dictionary",
+      "category": 8
+    },
+    {
+      "id": 139,
+      "en": "Template-based Test Case Generator",
+      "slug": "template-based-test-case-generator",
+      "category": 9
+    },
+    {
+      "id": 140,
+      "en": "Test Case Excel Generator",
+      "slug": "test-case-excel-generator",
+      "category": 9
+    },
+    {
+      "id": 141,
+      "en": "Boundary Value Generator",
+      "slug": "boundary-value-generator",
+      "category": 9
+    },
+    {
+      "id": 142,
+      "en": "Equivalence Partition Generator",
+      "slug": "equivalence-partition-generator",
+      "category": 9
+    },
+    {
+      "id": 143,
+      "en": "Decision Table Generator",
+      "slug": "decision-table-generator",
+      "category": 9
+    },
+    {
+      "id": 144,
+      "en": "Pairwise Test Generator",
+      "slug": "pairwise-test-generator",
+      "category": 9
+    },
+    {
+      "id": 145,
+      "en": "Test Pattern Generator",
+      "slug": "test-pattern-generator",
+      "category": 9
+    },
+    {
+      "id": 146,
+      "en": "Test Data Generator",
+      "slug": "test-data-generator",
+      "category": 9
+    },
+    {
+      "id": 147,
+      "en": "Invalid Input Generator",
+      "slug": "invalid-input-generator",
+      "category": 9
+    },
+    {
+      "id": 148,
+      "en": "Bug Report Generator",
+      "slug": "bug-report-generator",
+      "category": 9
+    },
+    {
+      "id": 149,
+      "en": "Test Report Generator",
+      "slug": "test-report-generator",
+      "category": 9
+    },
+    {
+      "id": 150,
+      "en": "Test Progress Calculator",
+      "slug": "test-progress-calculator",
+      "category": 9
+    },
+    {
+      "id": 151,
+      "en": "API Response Comparison",
+      "slug": "api-response-comparison",
+      "category": 9
+    },
+    {
+      "id": 152,
+      "en": "Expected vs Actual Comparison",
+      "slug": "expected-vs-actual-comparison",
+      "category": 9
+    },
+    {
+      "id": 153,
+      "en": "Screenshot Comparison",
+      "slug": "screenshot-comparison",
+      "category": 9
+    },
+    {
+      "id": 154,
+      "en": "AI Requirement to Test Case",
+      "slug": "ai-requirement-to-test-case",
+      "category": 9
+    },
+    {
+      "id": 155,
+      "en": "AI Specification Review",
+      "slug": "ai-specification-review",
+      "category": 9
+    },
+    {
+      "id": 156,
+      "en": "HTTP Request Builder",
+      "slug": "http-request-builder",
+      "category": 10
+    },
+    {
+      "id": 157,
+      "en": "cURL Generator",
+      "slug": "curl-generator",
+      "category": 10
+    },
+    {
+      "id": 158,
+      "en": "cURL to Java",
+      "slug": "curl-to-java",
+      "category": 10
+    },
+    {
+      "id": 159,
+      "en": "cURL to JavaScript",
+      "slug": "curl-to-javascript",
+      "category": 10
+    },
+    {
+      "id": 160,
+      "en": "cURL to Python",
+      "slug": "curl-to-python",
+      "category": 10
+    },
+    {
+      "id": 161,
+      "en": "HTTP Status Code Lookup",
+      "slug": "http-status-code-lookup",
+      "category": 10
+    },
+    {
+      "id": 162,
+      "en": "HTTP Header Parser",
+      "slug": "http-header-parser",
+      "category": 10
+    },
+    {
+      "id": 163,
+      "en": "URL Parser",
+      "slug": "url-parser",
+      "category": 10
+    },
+    {
+      "id": 164,
+      "en": "Query String Builder",
+      "slug": "query-string-builder",
+      "category": 10
+    },
+    {
+      "id": 165,
+      "en": "IP Address Validator",
+      "slug": "ip-address-validator",
+      "category": 10
+    },
+    {
+      "id": 166,
+      "en": "Subnet Calculator",
+      "slug": "subnet-calculator",
+      "category": 10
+    },
+    {
+      "id": 167,
+      "en": "OpenAPI Viewer",
+      "slug": "openapi-viewer",
+      "category": 10
+    },
+    {
+      "id": 168,
+      "en": "OpenAPI Validator",
+      "slug": "openapi-validator",
+      "category": 10
+    },
+    {
+      "id": 169,
+      "en": "API Mock Response Generator",
+      "slug": "api-mock-response-generator",
+      "category": 10
+    },
+    {
+      "id": 170,
+      "en": "WebSocket Tester",
+      "slug": "websocket-tester",
+      "category": 10
+    },
+    {
+      "id": 171,
+      "en": "Regex Tester",
+      "slug": "regex-tester",
+      "category": 11
+    },
+    {
+      "id": 172,
+      "en": "Regex Pattern Library",
+      "slug": "regex-pattern-library",
+      "category": 11
+    },
+    {
+      "id": 173,
+      "en": "JavaScript Formatter",
+      "slug": "javascript-formatter",
+      "category": 11
+    },
+    {
+      "id": 174,
+      "en": "TypeScript Formatter",
+      "slug": "typescript-formatter",
+      "category": 11
+    },
+    {
+      "id": 175,
+      "en": "HTML Formatter",
+      "slug": "html-formatter",
+      "category": 11
+    },
+    {
+      "id": 176,
+      "en": "CSS Formatter",
+      "slug": "css-formatter",
+      "category": 11
+    },
+    {
+      "id": 177,
+      "en": "XML Formatter",
+      "slug": "xml-formatter",
+      "category": 11
+    },
+    {
+      "id": 178,
+      "en": "XML Validator",
+      "slug": "xml-validator",
+      "category": 11
+    },
+    {
+      "id": 179,
+      "en": "YAML Formatter",
+      "slug": "yaml-formatter",
+      "category": 11
+    },
+    {
+      "id": 180,
+      "en": "YAML Validator",
+      "slug": "yaml-validator",
+      "category": 11
+    },
+    {
+      "id": 181,
+      "en": "Markdown Editor & Preview",
+      "slug": "markdown-editor-preview",
+      "category": 11
+    },
+    {
+      "id": 182,
+      "en": "Code Diff",
+      "slug": "code-diff",
+      "category": 11
+    },
+    {
+      "id": 183,
+      "en": "Java POJO Generator",
+      "slug": "java-pojo-generator",
+      "category": 11
+    },
+    {
+      "id": 184,
+      "en": "Java DTO Generator",
+      "slug": "java-dto-generator",
+      "category": 11
+    },
+    {
+      "id": 185,
+      "en": "Java Entity Generator",
+      "slug": "java-entity-generator",
+      "category": 11
+    },
+    {
+      "id": 186,
+      "en": "Java Enum Generator",
+      "slug": "java-enum-generator",
+      "category": 11
+    },
+    {
+      "id": 187,
+      "en": "TypeScript Type Generator",
+      "slug": "typescript-type-generator",
+      "category": 11
+    },
+    {
+      "id": 188,
+      "en": "React Component Generator",
+      "slug": "react-component-generator",
+      "category": 11
+    },
+    {
+      "id": 189,
+      "en": "Spring Boot CRUD Generator",
+      "slug": "spring-boot-crud-generator",
+      "category": 11
+    },
+    {
+      "id": 190,
+      "en": "Java Properties Editor",
+      "slug": "java-properties-editor",
+      "category": 11
+    },
+    {
+      "id": 191,
+      "en": ".env File Editor",
+      "slug": "env-file-editor",
+      "category": 11
+    },
+    {
+      "id": 192,
+      "en": "Java Stack Trace Formatter",
+      "slug": "java-stack-trace-formatter",
+      "category": 11
+    },
+    {
+      "id": 193,
+      "en": "Log File Viewer",
+      "slug": "log-file-viewer",
+      "category": 11
+    },
+    {
+      "id": 194,
+      "en": "Log File Filter",
+      "slug": "log-file-filter",
+      "category": 11
+    },
+    {
+      "id": 195,
+      "en": "Git Command Generator",
+      "slug": "git-command-generator",
+      "category": 11
+    },
+    {
+      "id": 196,
+      "en": "Dockerfile Generator",
+      "slug": "dockerfile-generator",
+      "category": 12
+    },
+    {
+      "id": 197,
+      "en": "Docker Compose Generator",
+      "slug": "docker-compose-generator",
+      "category": 12
+    },
+    {
+      "id": 198,
+      "en": "Kubernetes YAML Generator",
+      "slug": "kubernetes-yaml-generator",
+      "category": 12
+    },
+    {
+      "id": 199,
+      "en": "GitHub Actions Generator",
+      "slug": "github-actions-generator",
+      "category": 12
+    },
+    {
+      "id": 200,
+      "en": "Nginx Config Generator",
+      "slug": "nginx-config-generator",
+      "category": 12
+    },
+    {
+      "id": 201,
+      "en": "Chmod Calculator",
+      "slug": "chmod-calculator",
+      "category": 12
+    },
+    {
+      "id": 202,
+      "en": "Semantic Version Calculator",
+      "slug": "semantic-version-calculator",
+      "category": 12
+    },
+    {
+      "id": 203,
+      "en": ".gitignore Generator",
+      "slug": "gitignore-generator",
+      "category": 12
+    },
+    {
+      "id": 204,
+      "en": "Environment Variable Comparison",
+      "slug": "environment-variable-comparison",
+      "category": 12
+    },
+    {
+      "id": 205,
+      "en": "SSL Certificate Parser",
+      "slug": "ssl-certificate-parser",
+      "category": 12
+    },
+    {
+      "id": 206,
+      "en": "Image Compressor",
+      "slug": "image-compressor",
+      "category": 13
+    },
+    {
+      "id": 207,
+      "en": "Image Resizer",
+      "slug": "image-resizer",
+      "category": 13
+    },
+    {
+      "id": 208,
+      "en": "PNG to JPG",
+      "slug": "png-to-jpg",
+      "category": 13
+    },
+    {
+      "id": 209,
+      "en": "JPG to PNG",
+      "slug": "jpg-to-png",
+      "category": 13
+    },
+    {
+      "id": 210,
+      "en": "Image to WebP",
+      "slug": "image-to-webp",
+      "category": 13
+    },
+    {
+      "id": 211,
+      "en": "SVG Viewer",
+      "slug": "svg-viewer",
+      "category": 13
+    },
+    {
+      "id": 212,
+      "en": "SVG Optimizer",
+      "slug": "svg-optimizer",
+      "category": 13
+    },
+    {
+      "id": 213,
+      "en": "Favicon Generator",
+      "slug": "favicon-generator",
+      "category": 13
+    },
+    {
+      "id": 214,
+      "en": "Color Picker",
+      "slug": "color-picker",
+      "category": 13
+    },
+    {
+      "id": 215,
+      "en": "HEX/RGB/HSL Converter",
+      "slug": "hex-rgb-hsl-converter",
+      "category": 13
+    },
+    {
+      "id": 216,
+      "en": "CSS Gradient Generator",
+      "slug": "css-gradient-generator",
+      "category": 13
+    },
+    {
+      "id": 217,
+      "en": "CSS Box Shadow Generator",
+      "slug": "css-box-shadow-generator",
+      "category": 13
+    },
+    {
+      "id": 218,
+      "en": "CSS Border Radius Generator",
+      "slug": "css-border-radius-generator",
+      "category": 13
+    },
+    {
+      "id": 219,
+      "en": "Color Palette Generator",
+      "slug": "color-palette-generator",
+      "category": 13
+    },
+    {
+      "id": 220,
+      "en": "Color Contrast Checker",
+      "slug": "color-contrast-checker",
+      "category": 13
+    },
+    {
+      "id": 221,
+      "en": "Mermaid Editor",
+      "slug": "mermaid-editor",
+      "category": 14
+    },
+    {
+      "id": 222,
+      "en": "Flowchart Editor",
+      "slug": "flowchart-editor",
+      "category": 14
+    },
+    {
+      "id": 223,
+      "en": "Sequence Diagram Editor",
+      "slug": "sequence-diagram-editor",
+      "category": 14
+    },
+    {
+      "id": 224,
+      "en": "ER Diagram Editor",
+      "slug": "er-diagram-editor",
+      "category": 14
+    },
+    {
+      "id": 225,
+      "en": "Class Diagram Editor",
+      "slug": "class-diagram-editor",
+      "category": 14
+    },
+    {
+      "id": 226,
+      "en": "Markdown to HTML",
+      "slug": "markdown-to-html",
+      "category": 14
+    },
+    {
+      "id": 227,
+      "en": "Markdown to PDF",
+      "slug": "markdown-to-pdf",
+      "category": 14
+    },
+    {
+      "id": 228,
+      "en": "README Generator",
+      "slug": "readme-generator",
+      "category": 14
+    },
+    {
+      "id": 229,
+      "en": "API Documentation Generator",
+      "slug": "api-documentation-generator",
+      "category": 14
+    },
+    {
+      "id": 230,
+      "en": "Changelog Generator",
+      "slug": "changelog-generator",
+      "category": 14
+    },
+    {
+      "id": 231,
+      "en": "Project Structure Generator",
+      "slug": "project-structure-generator",
+      "category": 14
+    },
+    {
+      "id": 232,
+      "en": "Technical Design Template",
+      "slug": "technical-design-template",
+      "category": 14
+    },
+    {
+      "id": 233,
+      "en": "PDF Merge",
+      "slug": "pdf-merge",
+      "category": 15
+    },
+    {
+      "id": 234,
+      "en": "PDF Split",
+      "slug": "pdf-split",
+      "category": 15
+    },
+    {
+      "id": 235,
+      "en": "PDF Rotate",
+      "slug": "pdf-rotate",
+      "category": 15
+    },
+    {
+      "id": 236,
+      "en": "PDF Page Extractor",
+      "slug": "pdf-page-extractor",
+      "category": 15
+    },
+    {
+      "id": 237,
+      "en": "PDF to Image",
+      "slug": "pdf-to-image",
+      "category": 15
+    },
+    {
+      "id": 238,
+      "en": "Image to PDF",
+      "slug": "image-to-pdf",
+      "category": 15
+    },
+    {
+      "id": 239,
+      "en": "PDF Text Extractor",
+      "slug": "pdf-text-extractor",
+      "category": 15
+    },
+    {
+      "id": 240,
+      "en": "ZIP File Generator",
+      "slug": "zip-file-generator",
+      "category": 15
+    },
+    {
+      "id": 241,
+      "en": "ZIP File Extractor",
+      "slug": "zip-file-extractor",
+      "category": 15
+    },
+    {
+      "id": 242,
+      "en": "File Checksum Calculator",
+      "slug": "file-checksum-calculator",
+      "category": 15
+    },
+    {
+      "id": 243,
+      "en": "File Size Converter",
+      "slug": "file-size-converter",
+      "category": 15
+    },
+    {
+      "id": 244,
+      "en": "File Metadata Viewer",
+      "slug": "file-metadata-viewer",
+      "category": 15
+    },
+    {
+      "id": 245,
+      "en": "File Comparison",
+      "slug": "file-comparison",
+      "category": 15
+    }
+  ],
+  "ready": [
+    {
+      "id": 1,
+      "en": "JSON Formatter",
+      "slug": "json-formatter",
+      "category": 1,
+      "group": "core",
+      "vi": "Định dạng JSON",
+      "ja": "JSON整形"
+    },
+    {
+      "id": 2,
+      "en": "JSON Validator",
+      "slug": "json-validator",
+      "category": 1,
+      "group": "core",
+      "vi": "Kiểm tra JSON",
+      "ja": "JSON検証"
+    },
+    {
+      "id": 3,
+      "en": "JSON Minifier",
+      "slug": "json-minifier",
+      "category": 1,
+      "group": "core",
+      "vi": "Thu gọn JSON",
+      "ja": "JSON圧縮"
+    },
+    {
+      "id": 4,
+      "en": "JSON Tree Viewer",
+      "slug": "json-tree-viewer",
+      "category": 1,
+      "group": "core",
+      "vi": "Cây JSON",
+      "ja": "JSONツリービューアー"
+    },
+    {
+      "id": 5,
+      "en": "JSON Diff",
+      "slug": "json-diff",
+      "category": 1,
+      "group": "core",
+      "vi": "So sánh JSON",
+      "ja": "JSON差分"
+    },
+    {
+      "id": 6,
+      "en": "JSON to CSV",
+      "slug": "json-to-csv",
+      "category": 1,
+      "group": "core",
+      "vi": "JSON sang CSV",
+      "ja": "JSONからCSV"
+    },
+    {
+      "id": 8,
+      "en": "JSON to XML",
+      "slug": "json-to-xml",
+      "category": 1,
+      "group": "core",
+      "vi": "JSON sang XML",
+      "ja": "JSONからXML"
+    },
+    {
+      "id": 9,
+      "en": "JSON to YAML",
+      "slug": "json-to-yaml",
+      "category": 1,
+      "group": "core",
+      "vi": "JSON sang YAML",
+      "ja": "JSONからYAML"
+    },
+    {
+      "id": 10,
+      "en": "JSON to TypeScript Interface",
+      "slug": "json-to-typescript-interface",
+      "category": 1,
+      "group": "core",
+      "vi": "JSON sang TypeScript",
+      "ja": "JSONからTypeScriptインターフェース"
+    },
+    {
+      "id": 13,
+      "en": "JSON Schema Generator",
+      "slug": "json-schema-generator",
+      "category": 1,
+      "group": "core",
+      "vi": "Tạo JSON Schema từ mẫu",
+      "ja": "JSON Schema生成"
+    },
+    {
+      "id": 23,
+      "en": "CSV to SQL",
+      "slug": "csv-to-sql",
+      "category": 2,
+      "group": "core",
+      "vi": "CSV sang SQL",
+      "ja": "CSVからSQL"
+    },
+    {
+      "id": 24,
+      "en": "JSON to SQL",
+      "slug": "json-to-sql",
+      "category": 2,
+      "group": "core",
+      "vi": "JSON sang SQL",
+      "ja": "JSONからSQL"
+    },
+    {
+      "id": 25,
+      "en": "SQL IN Clause Generator",
+      "slug": "sql-in-clause-generator",
+      "category": 2,
+      "group": "core",
+      "vi": "Tạo mệnh đề SQL IN",
+      "ja": "SQL IN句生成"
+    },
+    {
+      "id": 26,
+      "en": "CREATE TABLE Generator",
+      "slug": "create-table-generator",
+      "category": 2,
+      "group": "core",
+      "vi": "Tạo lệnh CREATE TABLE",
+      "ja": "CREATE TABLE文生成"
+    },
+    {
+      "id": 27,
+      "en": "ALTER TABLE Generator",
+      "slug": "alter-table-generator",
+      "category": 2,
+      "group": "core",
+      "vi": "Tạo lệnh ALTER TABLE thêm cột",
+      "ja": "ALTER TABLE列追加文生成"
+    },
+    {
+      "id": 28,
+      "en": "INSERT Statement Generator",
+      "slug": "insert-statement-generator",
+      "category": 2,
+      "group": "core",
+      "vi": "Tạo lệnh INSERT",
+      "ja": "INSERT文生成"
+    },
+    {
+      "id": 29,
+      "en": "UPDATE Statement Generator",
+      "slug": "update-statement-generator",
+      "category": 2,
+      "group": "core",
+      "vi": "Tạo lệnh UPDATE",
+      "ja": "UPDATE文生成"
+    },
+    {
+      "id": 30,
+      "en": "DELETE Statement Generator",
+      "slug": "delete-statement-generator",
+      "category": 2,
+      "group": "core",
+      "vi": "Tạo lệnh DELETE",
+      "ja": "DELETE文生成"
+    },
+    {
+      "id": 46,
+      "en": "CSV Diff",
+      "slug": "csv-diff",
+      "category": 3,
+      "group": "core",
+      "vi": "So sánh CSV",
+      "ja": "CSV差分"
+    },
+    {
+      "id": 49,
+      "en": "Remove Duplicate Rows",
+      "slug": "remove-duplicate-rows",
+      "category": 3,
+      "group": "core",
+      "vi": "Xóa dòng CSV trùng",
+      "ja": "CSV重複行削除"
+    },
+    {
+      "id": 50,
+      "en": "CSV Viewer",
+      "slug": "csv-viewer",
+      "category": 3,
+      "group": "core",
+      "vi": "Xem dữ liệu CSV",
+      "ja": "CSVビューアー"
+    },
+    {
+      "id": 51,
+      "en": "CSV Validator",
+      "slug": "csv-validator",
+      "category": 3,
+      "group": "core",
+      "vi": "Kiểm tra CSV",
+      "ja": "CSV検証"
+    },
+    {
+      "id": 52,
+      "en": "CSV Column Extractor",
+      "slug": "csv-column-extractor",
+      "category": 3,
+      "group": "core",
+      "vi": "Trích xuất cột CSV",
+      "ja": "CSV列抽出"
+    },
+    {
+      "id": 53,
+      "en": "CSV Delimiter Converter",
+      "slug": "csv-delimiter-converter",
+      "category": 3,
+      "group": "core",
+      "vi": "Đổi dấu phân cách CSV",
+      "ja": "CSV区切り文字変換"
+    },
+    {
+      "id": 56,
+      "en": "Text Diff",
+      "slug": "text-diff",
+      "category": 4,
+      "group": "core",
+      "vi": "So sánh văn bản",
+      "ja": "テキスト差分"
+    },
+    {
+      "id": 57,
+      "en": "Word Counter",
+      "slug": "word-counter",
+      "category": 4,
+      "group": "core",
+      "vi": "Đếm từ",
+      "ja": "単語数カウンター"
+    },
+    {
+      "id": 58,
+      "en": "Character Counter",
+      "slug": "character-counter",
+      "category": 4,
+      "group": "core",
+      "vi": "Đếm ký tự",
+      "ja": "文字数カウンター"
+    },
+    {
+      "id": 59,
+      "en": "Byte Counter",
+      "slug": "byte-counter",
+      "category": 4,
+      "group": "core",
+      "vi": "Đếm byte UTF-8",
+      "ja": "UTF-8バイト数カウンター"
+    },
+    {
+      "id": 60,
+      "en": "Line Counter",
+      "slug": "line-counter",
+      "category": 4,
+      "group": "core",
+      "vi": "Đếm dòng",
+      "ja": "行数カウンター"
+    },
+    {
+      "id": 61,
+      "en": "Remove Duplicate Lines",
+      "slug": "remove-duplicate-lines",
+      "category": 4,
+      "group": "core",
+      "vi": "Xóa dòng trùng",
+      "ja": "重複行削除"
+    },
+    {
+      "id": 62,
+      "en": "Remove Empty Lines",
+      "slug": "remove-empty-lines",
+      "category": 4,
+      "group": "core",
+      "vi": "Xóa dòng trống",
+      "ja": "空行削除"
+    },
+    {
+      "id": 63,
+      "en": "Remove Extra Spaces",
+      "slug": "remove-extra-spaces",
+      "category": 4,
+      "group": "core",
+      "vi": "Thu gọn khoảng trắng",
+      "ja": "余分なスペース削除"
+    },
+    {
+      "id": 64,
+      "en": "Sort Lines",
+      "slug": "sort-lines",
+      "category": 4,
+      "group": "core",
+      "vi": "Sắp xếp dòng",
+      "ja": "行ソート"
+    },
+    {
+      "id": 65,
+      "en": "Reverse Lines",
+      "slug": "reverse-lines",
+      "category": 4,
+      "group": "core",
+      "vi": "Đảo thứ tự dòng",
+      "ja": "行順反転"
+    },
+    {
+      "id": 66,
+      "en": "Find and Replace",
+      "slug": "find-and-replace",
+      "category": 4,
+      "group": "core",
+      "vi": "Tìm và thay thế",
+      "ja": "検索と置換"
+    },
+    {
+      "id": 67,
+      "en": "Uppercase/Lowercase",
+      "slug": "uppercase-lowercase",
+      "category": 4,
+      "group": "core",
+      "vi": "Đổi chữ hoa và chữ thường",
+      "ja": "大文字・小文字変換"
+    },
+    {
+      "id": 68,
+      "en": "camelCase",
+      "slug": "camelcase",
+      "category": 4,
+      "group": "core",
+      "vi": "Chuyển sang camelCase",
+      "ja": "camelCase変換"
+    },
+    {
+      "id": 69,
+      "en": "snake_case",
+      "slug": "snake-case",
+      "category": 4,
+      "group": "core",
+      "vi": "Chuyển sang snake_case",
+      "ja": "snake_case変換"
+    },
+    {
+      "id": 70,
+      "en": "PascalCase",
+      "slug": "pascalcase",
+      "category": 4,
+      "group": "core",
+      "vi": "Chuyển sang PascalCase",
+      "ja": "PascalCase変換"
+    },
+    {
+      "id": 71,
+      "en": "kebab-case",
+      "slug": "kebab-case",
+      "category": 4,
+      "group": "core",
+      "vi": "Chuyển sang kebab-case",
+      "ja": "kebab-case変換"
+    },
+    {
+      "id": 72,
+      "en": "Text Escape/Unescape",
+      "slug": "text-escape-unescape",
+      "category": 4,
+      "group": "core",
+      "vi": "Escape và unescape chuỗi JSON",
+      "ja": "JSON文字列エスケープ"
+    },
+    {
+      "id": 73,
+      "en": "Text to Array",
+      "slug": "text-to-array",
+      "category": 4,
+      "group": "core",
+      "vi": "Dòng văn bản sang mảng",
+      "ja": "行テキストから配列"
+    },
+    {
+      "id": 74,
+      "en": "Array to Text",
+      "slug": "array-to-text",
+      "category": 4,
+      "group": "core",
+      "vi": "Mảng chuỗi sang văn bản",
+      "ja": "文字列配列からテキスト"
+    },
+    {
+      "id": 75,
+      "en": "CRLF/LF Converter",
+      "slug": "crlf-lf-converter",
+      "category": 4,
+      "group": "core",
+      "vi": "Chuyển đổi xuống dòng CRLF/LF",
+      "ja": "CRLF・LF変換"
+    },
+    {
+      "id": 76,
+      "en": "Base64 Encode",
+      "slug": "base64-encode",
+      "category": 5,
+      "group": "core",
+      "vi": "Mã hóa Base64",
+      "ja": "Base64エンコード"
+    },
+    {
+      "id": 77,
+      "en": "Base64 Decode",
+      "slug": "base64-decode",
+      "category": 5,
+      "group": "core",
+      "vi": "Giải mã Base64",
+      "ja": "Base64デコード"
+    },
+    {
+      "id": 80,
+      "en": "URL Encode/Decode",
+      "slug": "url-encode-decode",
+      "category": 5,
+      "group": "core",
+      "vi": "Mã hóa và giải mã URL",
+      "ja": "URLエンコード・デコード"
+    },
+    {
+      "id": 81,
+      "en": "HTML Encode/Decode",
+      "slug": "html-encode-decode",
+      "category": 5,
+      "group": "core",
+      "vi": "Mã hóa và giải mã thực thể HTML",
+      "ja": "HTML実体参照エンコード・デコード"
+    },
+    {
+      "id": 82,
+      "en": "Unicode Encode/Decode",
+      "slug": "unicode-encode-decode",
+      "category": 5,
+      "group": "core",
+      "vi": "Mã hóa và giải mã Unicode escape",
+      "ja": "Unicodeエスケープ変換"
+    },
+    {
+      "id": 83,
+      "en": "JWT Decoder",
+      "slug": "jwt-decoder",
+      "category": 5,
+      "group": "core",
+      "vi": "Đọc JWT",
+      "ja": "JWTデコーダー"
+    },
+    {
+      "id": 85,
+      "en": "Hex Encode/Decode",
+      "slug": "hex-encode-decode",
+      "category": 5,
+      "group": "core",
+      "vi": "Mã hóa và giải mã Hex UTF-8",
+      "ja": "UTF-8・16進変換"
+    },
+    {
+      "id": 86,
+      "en": "Binary Converter",
+      "slug": "binary-converter",
+      "category": 5,
+      "group": "core",
+      "vi": "Chuyển đổi nhị phân",
+      "ja": "2進数変換"
+    },
+    {
+      "id": 87,
+      "en": "ASCII Converter",
+      "slug": "ascii-converter",
+      "category": 5,
+      "group": "core",
+      "vi": "Chuyển ký tự và mã ASCII",
+      "ja": "ASCII変換"
+    },
+    {
+      "id": 88,
+      "en": "UTF-8 Converter",
+      "slug": "utf-8-converter",
+      "category": 5,
+      "group": "core",
+      "vi": "Chuyển văn bản và byte UTF-8",
+      "ja": "UTF-8バイト変換"
+    },
+    {
+      "id": 91,
+      "en": "UUID Generator",
+      "slug": "uuid-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo UUID v4",
+      "ja": "UUID v4生成"
+    },
+    {
+      "id": 92,
+      "en": "ULID Generator",
+      "slug": "ulid-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo ULID",
+      "ja": "ULID生成"
+    },
+    {
+      "id": 93,
+      "en": "Password Generator",
+      "slug": "password-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo mật khẩu",
+      "ja": "パスワード生成"
+    },
+    {
+      "id": 94,
+      "en": "Random String Generator",
+      "slug": "random-string-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo chuỗi ngẫu nhiên",
+      "ja": "ランダム文字列生成"
+    },
+    {
+      "id": 95,
+      "en": "Random Number Generator",
+      "slug": "random-number-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo số nguyên ngẫu nhiên",
+      "ja": "ランダム整数生成"
+    },
+    {
+      "id": 98,
+      "en": "Lorem Ipsum Generator",
+      "slug": "lorem-ipsum-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo đoạn văn Lorem Ipsum",
+      "ja": "Lorem Ipsum生成"
+    },
+    {
+      "id": 99,
+      "en": "Mock User Generator",
+      "slug": "mock-user-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo người dùng giả lập",
+      "ja": "テストユーザー生成"
+    },
+    {
+      "id": 101,
+      "en": "Mock Email Generator",
+      "slug": "mock-email-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo email giả lập",
+      "ja": "テストメールアドレス生成"
+    },
+    {
+      "id": 104,
+      "en": "Hash Generator",
+      "slug": "hash-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo mã băm SHA-2",
+      "ja": "SHA-2ハッシュ生成"
+    },
+    {
+      "id": 105,
+      "en": "HMAC Generator",
+      "slug": "hmac-generator",
+      "category": 6,
+      "group": "core",
+      "vi": "Tạo HMAC SHA-2",
+      "ja": "HMAC SHA-2生成"
+    },
+    {
+      "id": 106,
+      "en": "Unix Timestamp Converter",
+      "slug": "unix-timestamp-converter",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Đổi Unix timestamp",
+      "ja": "UNIXタイムスタンプ変換"
+    },
+    {
+      "id": 107,
+      "en": "Date Format Converter",
+      "slug": "date-format-converter",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Đổi định dạng ngày",
+      "ja": "日付書式変換"
+    },
+    {
+      "id": 108,
+      "en": "Date Difference Calculator",
+      "slug": "date-difference-calculator",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Tính chênh lệch ngày",
+      "ja": "日付差分計算"
+    },
+    {
+      "id": 109,
+      "en": "Time Difference Calculator",
+      "slug": "time-difference-calculator",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Tính chênh lệch giờ",
+      "ja": "時刻差分計算"
+    },
+    {
+      "id": 110,
+      "en": "Timezone Converter",
+      "slug": "timezone-converter",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Đổi múi giờ",
+      "ja": "タイムゾーン変換"
+    },
+    {
+      "id": 111,
+      "en": "Cron Expression Generator",
+      "slug": "cron-expression-generator",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Tạo biểu thức cron",
+      "ja": "cron式生成"
+    },
+    {
+      "id": 112,
+      "en": "Cron Expression Parser",
+      "slug": "cron-expression-parser",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Phân tích biểu thức cron",
+      "ja": "cron式解析"
+    },
+    {
+      "id": 113,
+      "en": "Work Time Calculator",
+      "slug": "work-time-calculator",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Tính giờ làm việc",
+      "ja": "実働時間計算"
+    },
+    {
+      "id": 114,
+      "en": "Overtime Calculator",
+      "slug": "overtime-calculator",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Tính giờ tăng ca",
+      "ja": "残業時間計算"
+    },
+    {
+      "id": 115,
+      "en": "Business Days Calculator",
+      "slug": "business-days-calculator",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Đếm ngày làm việc",
+      "ja": "営業日数計算"
+    },
+    {
+      "id": 117,
+      "en": "ISO 8601 Converter",
+      "slug": "iso-8601-converter",
+      "category": 7,
+      "group": "japan-qa",
+      "vi": "Chuẩn hóa ISO 8601",
+      "ja": "ISO 8601変換"
+    },
+    {
+      "id": 118,
+      "en": "Full-width to Half-width",
+      "slug": "full-width-to-half-width",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển toàn chiều rộng sang bán chiều rộng",
+      "ja": "全角→半角変換"
+    },
+    {
+      "id": 119,
+      "en": "Half-width to Full-width",
+      "slug": "half-width-to-full-width",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển bán chiều rộng sang toàn chiều rộng",
+      "ja": "半角→全角変換"
+    },
+    {
+      "id": 120,
+      "en": "Hiragana to Katakana",
+      "slug": "hiragana-to-katakana",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển Hiragana sang Katakana",
+      "ja": "ひらがな→カタカナ変換"
+    },
+    {
+      "id": 121,
+      "en": "Katakana to Hiragana",
+      "slug": "katakana-to-hiragana",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển Katakana sang Hiragana",
+      "ja": "カタカナ→ひらがな変換"
+    },
+    {
+      "id": 122,
+      "en": "Kana to Romaji",
+      "slug": "kana-to-romaji",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển Kana sang Romaji",
+      "ja": "かな→ローマ字変換"
+    },
+    {
+      "id": 123,
+      "en": "Romaji to Kana",
+      "slug": "romaji-to-kana",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển Romaji sang Kana",
+      "ja": "ローマ字→かな変換"
+    },
+    {
+      "id": 124,
+      "en": "Japanese Character Counter",
+      "slug": "japanese-character-counter",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Đếm ký tự tiếng Nhật",
+      "ja": "日本語文字数カウンター"
+    },
+    {
+      "id": 125,
+      "en": "Japanese Byte Counter",
+      "slug": "japanese-byte-counter",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Đếm byte văn bản tiếng Nhật",
+      "ja": "日本語バイト数カウンター"
+    },
+    {
+      "id": 126,
+      "en": "Shift-JIS to UTF-8",
+      "slug": "shift-jis-to-utf-8",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển Shift-JIS sang UTF-8",
+      "ja": "Shift-JIS→UTF-8変換"
+    },
+    {
+      "id": 127,
+      "en": "UTF-8 to Shift-JIS",
+      "slug": "utf-8-to-shift-jis",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Chuyển UTF-8 sang Shift-JIS",
+      "ja": "UTF-8→Shift-JIS変換"
+    },
+    {
+      "id": 128,
+      "en": "Japanese Name Test Data Generator",
+      "slug": "japanese-name-test-data-generator",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Tạo dữ liệu tên Nhật kiểm thử",
+      "ja": "日本人名テストデータ生成"
+    },
+    {
+      "id": 129,
+      "en": "Japanese Address Test Data Generator",
+      "slug": "japanese-address-test-data-generator",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Tạo địa chỉ Nhật kiểm thử",
+      "ja": "日本住所テストデータ生成"
+    },
+    {
+      "id": 130,
+      "en": "Japanese Postal Code Validator",
+      "slug": "japanese-postal-code-validator",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Kiểm tra định dạng mã bưu chính Nhật",
+      "ja": "日本の郵便番号の書式チェック"
+    },
+    {
+      "id": 131,
+      "en": "Japanese Phone Number Validator",
+      "slug": "japanese-phone-number-validator",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Kiểm tra định dạng số điện thoại Nhật",
+      "ja": "日本の電話番号の書式チェック"
+    },
+    {
+      "id": 132,
+      "en": "Japanese Era Date Converter",
+      "slug": "japanese-era-date-converter",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Đổi ngày theo niên hiệu Nhật",
+      "ja": "和暦・西暦変換"
+    },
+    {
+      "id": 133,
+      "en": "Japanese IT Glossary",
+      "slug": "japanese-it-glossary",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Thuật ngữ IT tiếng Nhật",
+      "ja": "IT用語集（日本語）"
+    },
+    {
+      "id": 134,
+      "en": "Japanese Specification Template",
+      "slug": "japanese-specification-template",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Mẫu đặc tả tiếng Nhật",
+      "ja": "仕様書テンプレート"
+    },
+    {
+      "id": 135,
+      "en": "Japanese Test Case Template",
+      "slug": "japanese-test-case-template",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Mẫu test case tiếng Nhật",
+      "ja": "テストケーステンプレート"
+    },
+    {
+      "id": 136,
+      "en": "Japanese Bug Report Generator",
+      "slug": "japanese-bug-report-generator",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Tạo báo cáo lỗi tiếng Nhật",
+      "ja": "不具合報告書生成"
+    },
+    {
+      "id": 137,
+      "en": "Japanese Business Email Template",
+      "slug": "japanese-business-email-template",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Mẫu email công việc tiếng Nhật",
+      "ja": "ビジネスメールテンプレート"
+    },
+    {
+      "id": 138,
+      "en": "Japanese Variable Name Dictionary",
+      "slug": "japanese-variable-name-dictionary",
+      "category": 8,
+      "group": "japan-qa",
+      "vi": "Từ điển tên biến tiếng Nhật",
+      "ja": "変数名辞書（日本語）"
+    },
+    {
+      "id": 139,
+      "en": "Template-based Test Case Generator",
+      "slug": "template-based-test-case-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo test case theo mẫu",
+      "ja": "テンプレート式テストケース生成"
+    },
+    {
+      "id": 141,
+      "en": "Boundary Value Generator",
+      "slug": "boundary-value-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo giá trị biên",
+      "ja": "境界値生成"
+    },
+    {
+      "id": 142,
+      "en": "Equivalence Partition Generator",
+      "slug": "equivalence-partition-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo lớp tương đương",
+      "ja": "同値分割生成"
+    },
+    {
+      "id": 143,
+      "en": "Decision Table Generator",
+      "slug": "decision-table-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo bảng quyết định",
+      "ja": "デシジョンテーブル生成"
+    },
+    {
+      "id": 144,
+      "en": "Pairwise Test Generator",
+      "slug": "pairwise-test-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo test bao phủ từng cặp",
+      "ja": "ペアワイズテスト生成"
+    },
+    {
+      "id": 145,
+      "en": "Test Pattern Generator",
+      "slug": "test-pattern-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo tổ hợp kiểm thử",
+      "ja": "テストパターン生成"
+    },
+    {
+      "id": 146,
+      "en": "Test Data Generator",
+      "slug": "test-data-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo dữ liệu kiểm thử",
+      "ja": "テストデータ生成"
+    },
+    {
+      "id": 147,
+      "en": "Invalid Input Generator",
+      "slug": "invalid-input-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo đầu vào ngoài miền hợp lệ",
+      "ja": "無効入力生成"
+    },
+    {
+      "id": 148,
+      "en": "Bug Report Generator",
+      "slug": "bug-report-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo mẫu báo cáo lỗi",
+      "ja": "バグ報告書生成"
+    },
+    {
+      "id": 149,
+      "en": "Test Report Generator",
+      "slug": "test-report-generator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tạo mẫu báo cáo kiểm thử",
+      "ja": "テスト報告書生成"
+    },
+    {
+      "id": 150,
+      "en": "Test Progress Calculator",
+      "slug": "test-progress-calculator",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "Tính tiến độ kiểm thử",
+      "ja": "テスト進捗計算"
+    },
+    {
+      "id": 151,
+      "en": "API Response Comparison",
+      "slug": "api-response-comparison",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "So sánh JSON phản hồi API",
+      "ja": "API応答JSON比較"
+    },
+    {
+      "id": 152,
+      "en": "Expected vs Actual Comparison",
+      "slug": "expected-vs-actual-comparison",
+      "category": 9,
+      "group": "japan-qa",
+      "vi": "So sánh mong đợi với thực tế",
+      "ja": "期待結果と実際の結果の比較"
+    },
+    {
+      "id": 157,
+      "en": "cURL Generator",
+      "slug": "curl-generator",
+      "category": 10,
+      "group": "developer",
+      "vi": "Tạo lệnh cURL",
+      "ja": "cURL コマンド生成"
+    },
+    {
+      "id": 161,
+      "en": "HTTP Status Code Lookup",
+      "slug": "http-status-code-lookup",
+      "category": 10,
+      "group": "developer",
+      "vi": "Tra cứu mã HTTP phổ biến",
+      "ja": "主な HTTP ステータスコード検索"
+    },
+    {
+      "id": 162,
+      "en": "HTTP Header Parser",
+      "slug": "http-header-parser",
+      "category": 10,
+      "group": "developer",
+      "vi": "Phân tích header HTTP",
+      "ja": "HTTP ヘッダー解析"
+    },
+    {
+      "id": 163,
+      "en": "URL Parser",
+      "slug": "url-parser",
+      "category": 10,
+      "group": "developer",
+      "vi": "Phân tích URL",
+      "ja": "URL 解析"
+    },
+    {
+      "id": 164,
+      "en": "Query String Builder",
+      "slug": "query-string-builder",
+      "category": 10,
+      "group": "developer",
+      "vi": "Tạo chuỗi truy vấn",
+      "ja": "クエリ文字列生成"
+    },
+    {
+      "id": 165,
+      "en": "IP Address Validator",
+      "slug": "ip-address-validator",
+      "category": 10,
+      "group": "developer",
+      "vi": "Kiểm tra địa chỉ IP",
+      "ja": "IP アドレス検証"
+    },
+    {
+      "id": 166,
+      "en": "Subnet Calculator",
+      "slug": "subnet-calculator",
+      "category": 10,
+      "group": "developer",
+      "vi": "Tính subnet IPv4",
+      "ja": "IPv4 サブネット計算"
+    },
+    {
+      "id": 169,
+      "en": "API Mock Response Generator",
+      "slug": "api-mock-response-generator",
+      "category": 10,
+      "group": "developer",
+      "vi": "Tạo phản hồi API giả lập",
+      "ja": "API モックレスポンス生成"
+    },
+    {
+      "id": 182,
+      "en": "Code Diff",
+      "slug": "code-diff",
+      "category": 11,
+      "group": "developer",
+      "vi": "So sánh mã nguồn",
+      "ja": "コード差分"
+    },
+    {
+      "id": 183,
+      "en": "Java POJO Generator",
+      "slug": "java-pojo-generator",
+      "category": 11,
+      "group": "developer",
+      "vi": "Tạo Java POJO",
+      "ja": "Java POJO 生成"
+    },
+    {
+      "id": 184,
+      "en": "Java DTO Generator",
+      "slug": "java-dto-generator",
+      "category": 11,
+      "group": "developer",
+      "vi": "Tạo Java DTO",
+      "ja": "Java DTO 生成"
+    },
+    {
+      "id": 186,
+      "en": "Java Enum Generator",
+      "slug": "java-enum-generator",
+      "category": 11,
+      "group": "developer",
+      "vi": "Tạo Java enum",
+      "ja": "Java enum 生成"
+    },
+    {
+      "id": 187,
+      "en": "TypeScript Type Generator",
+      "slug": "typescript-type-generator",
+      "category": 11,
+      "group": "developer",
+      "vi": "Tạo kiểu TypeScript từ JSON",
+      "ja": "JSON から TypeScript 型を生成"
+    },
+    {
+      "id": 188,
+      "en": "React Component Generator",
+      "slug": "react-component-generator",
+      "category": 11,
+      "group": "developer",
+      "vi": "Tạo component React",
+      "ja": "React コンポーネント生成"
+    },
+    {
+      "id": 190,
+      "en": "Java Properties Editor",
+      "slug": "java-properties-editor",
+      "category": 11,
+      "group": "developer",
+      "vi": "Chỉnh sửa Java properties",
+      "ja": "Java properties 編集"
+    },
+    {
+      "id": 191,
+      "en": ".env File Editor",
+      "slug": "env-file-editor",
+      "category": 11,
+      "group": "developer",
+      "vi": "Chỉnh sửa tệp .env",
+      "ja": ".env ファイル編集"
+    },
+    {
+      "id": 192,
+      "en": "Java Stack Trace Formatter",
+      "slug": "java-stack-trace-formatter",
+      "category": 11,
+      "group": "developer",
+      "vi": "Định dạng stack trace Java",
+      "ja": "Java スタックトレース整形"
+    },
+    {
+      "id": 193,
+      "en": "Log File Viewer",
+      "slug": "log-file-viewer",
+      "category": 11,
+      "group": "developer",
+      "vi": "Xem nội dung log",
+      "ja": "ログファイル表示"
+    },
+    {
+      "id": 194,
+      "en": "Log File Filter",
+      "slug": "log-file-filter",
+      "category": 11,
+      "group": "developer",
+      "vi": "Lọc dòng log",
+      "ja": "ログ行フィルター"
+    },
+    {
+      "id": 195,
+      "en": "Git Command Generator",
+      "slug": "git-command-generator",
+      "category": 11,
+      "group": "developer",
+      "vi": "Tạo lệnh Git",
+      "ja": "Git コマンド生成"
+    },
+    {
+      "id": 196,
+      "en": "Dockerfile Generator",
+      "slug": "dockerfile-generator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tạo Dockerfile",
+      "ja": "Dockerfile 生成"
+    },
+    {
+      "id": 197,
+      "en": "Docker Compose Generator",
+      "slug": "docker-compose-generator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tạo Docker Compose",
+      "ja": "Docker Compose 生成"
+    },
+    {
+      "id": 198,
+      "en": "Kubernetes YAML Generator",
+      "slug": "kubernetes-yaml-generator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tạo YAML Kubernetes",
+      "ja": "Kubernetes YAML 生成"
+    },
+    {
+      "id": 200,
+      "en": "Nginx Config Generator",
+      "slug": "nginx-config-generator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tạo cấu hình Nginx",
+      "ja": "Nginx 設定生成"
+    },
+    {
+      "id": 201,
+      "en": "Chmod Calculator",
+      "slug": "chmod-calculator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tính quyền chmod",
+      "ja": "chmod 権限計算"
+    },
+    {
+      "id": 202,
+      "en": "Semantic Version Calculator",
+      "slug": "semantic-version-calculator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tính phiên bản SemVer",
+      "ja": "セマンティックバージョン計算"
+    },
+    {
+      "id": 203,
+      "en": ".gitignore Generator",
+      "slug": "gitignore-generator",
+      "category": 12,
+      "group": "developer",
+      "vi": "Tạo .gitignore",
+      "ja": ".gitignore 生成"
+    },
+    {
+      "id": 204,
+      "en": "Environment Variable Comparison",
+      "slug": "environment-variable-comparison",
+      "category": 12,
+      "group": "developer",
+      "vi": "So sánh biến môi trường",
+      "ja": "環境変数比較"
+    },
+    {
+      "id": 206,
+      "en": "Image Compressor",
+      "slug": "image-compressor",
+      "category": 13,
+      "group": "developer",
+      "vi": "Nén ảnh sang JPEG",
+      "ja": "JPEG 画像圧縮"
+    },
+    {
+      "id": 207,
+      "en": "Image Resizer",
+      "slug": "image-resizer",
+      "category": 13,
+      "group": "developer",
+      "vi": "Đổi kích thước ảnh",
+      "ja": "画像リサイズ"
+    },
+    {
+      "id": 208,
+      "en": "PNG to JPG",
+      "slug": "png-to-jpg",
+      "category": 13,
+      "group": "developer",
+      "vi": "Đổi PNG sang JPG",
+      "ja": "PNG から JPG に変換"
+    },
+    {
+      "id": 209,
+      "en": "JPG to PNG",
+      "slug": "jpg-to-png",
+      "category": 13,
+      "group": "developer",
+      "vi": "Đổi JPG sang PNG",
+      "ja": "JPG から PNG に変換"
+    },
+    {
+      "id": 210,
+      "en": "Image to WebP",
+      "slug": "image-to-webp",
+      "category": 13,
+      "group": "developer",
+      "vi": "Đổi ảnh sang WebP",
+      "ja": "WebP 画像変換"
+    },
+    {
+      "id": 215,
+      "en": "HEX/RGB/HSL Converter",
+      "slug": "hex-rgb-hsl-converter",
+      "category": 13,
+      "group": "developer",
+      "vi": "Đổi mã màu HEX, RGB và HSL",
+      "ja": "HEX・RGB・HSL 変換"
+    },
+    {
+      "id": 216,
+      "en": "CSS Gradient Generator",
+      "slug": "css-gradient-generator",
+      "category": 13,
+      "group": "developer",
+      "vi": "Tạo gradient CSS",
+      "ja": "CSS グラデーション生成"
+    },
+    {
+      "id": 217,
+      "en": "CSS Box Shadow Generator",
+      "slug": "css-box-shadow-generator",
+      "category": 13,
+      "group": "developer",
+      "vi": "Tạo box-shadow CSS",
+      "ja": "CSS box-shadow 生成"
+    },
+    {
+      "id": 218,
+      "en": "CSS Border Radius Generator",
+      "slug": "css-border-radius-generator",
+      "category": 13,
+      "group": "developer",
+      "vi": "Tạo border-radius CSS",
+      "ja": "CSS border-radius 生成"
+    },
+    {
+      "id": 219,
+      "en": "Color Palette Generator",
+      "slug": "color-palette-generator",
+      "category": 13,
+      "group": "developer",
+      "vi": "Tạo bảng màu",
+      "ja": "カラーパレット生成"
+    },
+    {
+      "id": 220,
+      "en": "Color Contrast Checker",
+      "slug": "color-contrast-checker",
+      "category": 13,
+      "group": "developer",
+      "vi": "Kiểm tra độ tương phản màu",
+      "ja": "カラーコントラスト検証"
+    },
+    {
+      "id": 226,
+      "en": "Markdown to HTML",
+      "slug": "markdown-to-html",
+      "category": 14,
+      "group": "developer",
+      "vi": "Đổi Markdown cơ bản sang HTML",
+      "ja": "基本 Markdown から HTML に変換"
+    },
+    {
+      "id": 228,
+      "en": "README Generator",
+      "slug": "readme-generator",
+      "category": 14,
+      "group": "developer",
+      "vi": "Tạo tệp README",
+      "ja": "README 生成"
+    },
+    {
+      "id": 229,
+      "en": "API Documentation Generator",
+      "slug": "api-documentation-generator",
+      "category": 14,
+      "group": "developer",
+      "vi": "Tạo tài liệu API",
+      "ja": "API ドキュメント生成"
+    },
+    {
+      "id": 230,
+      "en": "Changelog Generator",
+      "slug": "changelog-generator",
+      "category": 14,
+      "group": "developer",
+      "vi": "Tạo changelog",
+      "ja": "変更履歴生成"
+    },
+    {
+      "id": 231,
+      "en": "Project Structure Generator",
+      "slug": "project-structure-generator",
+      "category": 14,
+      "group": "developer",
+      "vi": "Tạo cây thư mục dự án",
+      "ja": "プロジェクト構成生成"
+    },
+    {
+      "id": 232,
+      "en": "Technical Design Template",
+      "slug": "technical-design-template",
+      "category": 14,
+      "group": "developer",
+      "vi": "Mẫu thiết kế kỹ thuật",
+      "ja": "技術設計テンプレート"
+    },
+    {
+      "id": 242,
+      "en": "File Checksum Calculator",
+      "slug": "file-checksum-calculator",
+      "category": 15,
+      "group": "developer",
+      "vi": "Tính checksum tệp",
+      "ja": "ファイルチェックサム計算"
+    },
+    {
+      "id": 243,
+      "en": "File Size Converter",
+      "slug": "file-size-converter",
+      "category": 15,
+      "group": "developer",
+      "vi": "Đổi đơn vị dung lượng tệp",
+      "ja": "ファイルサイズ単位変換"
+    },
+    {
+      "id": 244,
+      "en": "File Metadata Viewer",
+      "slug": "file-metadata-viewer",
+      "category": 15,
+      "group": "developer",
+      "vi": "Xem siêu dữ liệu tệp",
+      "ja": "ファイルメタデータ表示"
+    },
+    {
+      "id": 245,
+      "en": "File Comparison",
+      "slug": "file-comparison",
+      "category": 15,
+      "group": "developer",
+      "vi": "So sánh hai tệp",
+      "ja": "ファイル比較"
+    }
+  ]
+}

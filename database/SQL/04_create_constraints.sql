@@ -1,0 +1,2 @@
+-- Column-level and multicolumn constraints are defined with their tables in 03_create_tables.sql.
+-- Case-insensitive email uniqueness and conditional subscription uniqueness use indexes in SQL 05.

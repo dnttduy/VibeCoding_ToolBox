@@ -1,0 +1,27 @@
+Requirement ID,Source section,Scenario,Expected evidence,Evidence status
+FR-01,8,Tìm theo locale và điều hướng palette,E2E home search,TESTED
+FR-02,6 and 8,Mở deep link và chạy tool,Tool implementation matrix,PARTIAL
+FR-03,8,Tải kết quả mẫu và sửa input lỗi,E2E tool workbench,TESTED
+FR-04,8,Đổi locale / theme và reflow,E2E accessibility,PARTIAL
+FR-05,8,Mở trang được nhớ và chạy offline,E2E offline,TESTED
+FR-06,5 and 6,Registry có đủ ID và link có trạng thái,Registry test and tool matrix,TESTED
+FR-07,9,Chạy pipeline và chặn type mismatch,Pipeline integration,TESTED
+FR-08,9,Batch một file lỗi và hủy một bước,Batch integration,NOT_STARTED
+FR-09,10,Session và phân quyền đối tượng,Auth integration,PARTIAL
+FR-10,13,Replay webhook và kiểm entitlement,Payment integration,NOT_STARTED
+FR-11,12,Admin bị chặn nếu thiếu quyền,Admin E2E and audit,PARTIAL
+FR-12,11 and 20,Khởi tạo DB ZIP độc lập,Database test report,PARTIAL
+FR-13,8,Trang trợ giúp và chính sách có thể truy cập,Content E2E,PARTIAL
+FR-14,22,Agent tiếp tục đúng task từ ZIP,Checkpoint recovery test,TESTED
+FR-15,13 and 7,Thiếu cấu hình bên ngoài,External setup checklist,PARTIAL
+NFR-01,14,Payload không xuất hiện ở storage/network,Security test report,PARTIAL
+NFR-02,8,Keyboard/focus/contrast/reflow,Accessibility E2E,PARTIAL
+NFR-03,15,Lighthouse production,Performance report,NOT_EXECUTED
+NFR-04,5,Bundle theo route và metadata mở rộng,Registry test and performance report,NOT_EXECUTED
+NFR-05,16,Ma trận browser/viewport,E2E report,NOT_EXECUTED
+NFR-06,14,Quét secret và thử app role,Security and DB reports,NOT_EXECUTED
+NFR-07,16,Đo line branch function,Unit test report,NOT_EXECUTED
+NFR-08,14 and 15,Giới hạn tài nguyên và hủy,Security and performance reports,NOT_EXECUTED
+NFR-09,15,Sitemap/canonical/hreflang/404,SEO smoke test,NOT_EXECUTED
+NFR-10,20 and 22,Clean build và khôi phục,Final acceptance and database reports,NOT_EXECUTED
+NFR-11,14 and 21,Rà soát dependency và checksum,Notices and acceptance,NOT_EXECUTED

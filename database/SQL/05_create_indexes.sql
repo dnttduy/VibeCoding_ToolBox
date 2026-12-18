@@ -1,0 +1,34 @@
+CREATE UNIQUE INDEX users_email_unique ON users (lower(email)) WHERE deleted_at IS NULL;
+CREATE INDEX sessions_user_id ON sessions (user_id);
+CREATE INDEX sessions_expires_at ON sessions (expires_at);
+CREATE INDEX account_tokens_user_id ON account_tokens (user_id);
+CREATE INDEX account_tokens_expires_at ON account_tokens (expires_at);
+CREATE INDEX user_roles_role_code ON user_roles (role_code);
+CREATE INDEX role_permissions_permission_code ON role_permissions (permission_code);
+CREATE INDEX tools_category_id ON tools (category_id);
+CREATE INDEX user_favorites_tool_id ON user_favorites (tool_id);
+CREATE INDEX user_recent_tools_tool_id ON user_recent_tools (tool_id);
+CREATE INDEX user_recent_tools_user_date ON user_recent_tools (user_id, used_at DESC);
+CREATE INDEX team_members_user_id ON team_members (user_id);
+CREATE INDEX team_invitations_team_id ON team_invitations (team_id);
+CREATE INDEX team_invitations_expires_at ON team_invitations (expires_at);
+CREATE INDEX templates_user_id ON templates (user_id);
+CREATE INDEX templates_team_id ON templates (team_id);
+CREATE INDEX templates_tool_id ON templates (tool_id);
+CREATE INDEX workflows_user_id ON workflows (user_id);
+CREATE INDEX workflows_team_id ON workflows (team_id);
+CREATE INDEX workflow_steps_tool_id ON workflow_steps (tool_id);
+CREATE INDEX subscriptions_user_id ON subscriptions (user_id);
+CREATE INDEX subscriptions_team_id ON subscriptions (team_id);
+CREATE INDEX subscriptions_plan_code ON subscriptions (plan_code);
+CREATE UNIQUE INDEX subscriptions_current_user ON subscriptions (user_id)
+  WHERE user_id IS NOT NULL AND state IN ('trialing','active','past_due');
+CREATE UNIQUE INDEX subscriptions_current_team ON subscriptions (team_id)
+  WHERE team_id IS NOT NULL AND state IN ('trialing','active','past_due');
+CREATE INDEX payments_subscription_id ON payments (subscription_id);
+CREATE INDEX payment_events_payment_id ON payment_events (payment_id);
+CREATE INDEX feedback_user_id ON feedback (user_id);
+CREATE INDEX feedback_tool_id ON feedback (tool_id);
+CREATE INDEX feedback_state_created ON feedback (state, created_at DESC);
+CREATE INDEX audit_logs_actor_id ON audit_logs (actor_id);
+CREATE INDEX audit_logs_created_at ON audit_logs (created_at);
